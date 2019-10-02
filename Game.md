@@ -23,20 +23,29 @@
 
 1. 有效账户
 ```php
-	// 请求数据
-	{"event": "login", "username": "lai", "password": "lai"}
+// 请求数据
+{"event": "login", "username": "lai", "password": "lai"}
 
-	// 返回数据
-	{"event": "login", "code": 0, "expired": "2019-10-07"}
+// 返回数据
+{"event": "login", "code": 0, "expired": "2019-10-07"}
 ```
 
 2. 过期账户（账户存在，但是已过期）
 ```php
-	// 请求数据
-	{"event": "login", "username": "test", "password": "test123"}
+// 请求数据
+{"event": "login", "username": "test", "password": "test123"}
 
-	// 返回数据
-	{"event": "login", "code": 2, "password": "账户已到期"}
+// 返回数据
+{"event": "login", "code": 2, "password": "账户已到期"}
+```
+
+3. 无效账户（账户不存在或密码错误）
+```php
+// 请求数据
+{"event": "login", "username": "lai", "password": "随便编写错误密码"}
+
+// 返回数据
+{"event": "login", "code": 1, "password": "账户验证失败"}
 ```
 
 3. 无效账户（账户不存在或密码错误）
