@@ -70,7 +70,7 @@
 {"event": "message", "wxid": "1234566@chatroom", "url": "http://game.com/?state=c2NlbmDDDDyMTQ5MDM"}
 
 // XML格式
-{"event": "message", "wxid": "1234566@chatroom", "message": "<?xml version='1.0'?><msg><appmsg><title>20人暗宝(房间号:945996)</title><des>http://game.com/?state=c2NlbmU9YW5iYW9fcm9vbT05NDU5OTZfdW5pZD0xMzMwMDY4</des><action>view</action><type>5</type><showtype>0</showtype><soundtype>0</soundtype><mediatagname /><messageext /><messageaction /><content /><contentattr>0</contentattr><url>http://game.com/?state=c2NlbmU9YW5iYW9fcm9vbT05NDU5OTZfdW5pZD0xMzMwMDY4</url><lowurl /><dataurl /><lowdataurl /><songalbumurl /><songlyric /><appattach><totallen>0</totallen><attachid /><emoticonmd5 /><fileext /><cdnthumbaeskey /><aeskey /></appattach><extinfo /><sourceusername /><sourcedisplayname /><thumburl /><md5 /><statextstr /><webviewshared><jsAppId /></webviewshared></appmsg><fromusername>wxid_7349883499022</fromusername><scene>0</scene><appinfo><version>1</version><appname></appname></appinfo><commenturl></commenturl></msg>"}
+{"event": "message", "wxid": "1234566@chatroom", "message": "<?xml version='1.0'?><msg><appmsg><title>20人游戏(房间号:945996)</title><des>http://game.com/?state=c2NlbmU9YW5iYW9fcm9vbT05NDU5OTZfdW5pZD0xMzMwMDY4</des><action>view</action><type>5</type><showtype>0</showtype><soundtype>0</soundtype><mediatagname /><messageext /><messageaction /><content /><contentattr>0</contentattr><url>http://game.com/?state=c2NlbmU9YW5iYW9fcm9vbT05NDU5OTZfdW5pZD0xMzMwMDY4</url><lowurl /><dataurl /><lowdataurl /><songalbumurl /><songlyric /><appattach><totallen>0</totallen><attachid /><emoticonmd5 /><fileext /><cdnthumbaeskey /><aeskey /></appattach><extinfo /><sourceusername /><sourcedisplayname /><thumburl /><md5 /><statextstr /><webviewshared><jsAppId /></webviewshared></appmsg><fromusername>wxid_7349883499022</fromusername><scene>0</scene><appinfo><version>1</version><appname></appname></appinfo><commenturl></commenturl></msg>"}
 ```
 
 * #### 参数列表 (参数均为字符串格式)
@@ -123,7 +123,7 @@
 <?xml version="1.0"?>
 <msg>
 	<appmsg appid="" sdkver="0">
-		<title>20人暗宝(房间号:945996)</title>
+		<title>20人游戏(房间号:945996)</title>
 		<des>http://game.com/?state=c2NlbmU9YW5iYW9fcm9vbT05NDU5OTZfdW5pZD0xMzMwMDY4</des>
 		<action>view</action>
 		<type>5</type>
